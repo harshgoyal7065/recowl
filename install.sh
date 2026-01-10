@@ -2,6 +2,10 @@
 # Recowl Installer - Standalone installation script
 # This script only handles installation, not the main functionality
 
+# Exit immediately if a#!/usr/bin/env bash
+# Recowl Installer - Standalone installation script
+# This script only handles installation, not the main functionality
+
 # Exit immediately if any command fails
 set -e
 
@@ -228,7 +232,7 @@ show_completion_message() {
 main() {
     # Print banner
     echo -e "${BLUE}╔════════════════════════════════════════╗${NC}"
-    echo -e "${BLUE}║   Recowl Installer v${VERSION}         ║${NC}"
+    echo -e "${BLUE}║   Recowl Installer v${VERSION}              ║${NC}"
     echo -e "${BLUE}║   Development Setup Recovery Tool      ║${NC}"
     echo -e "${BLUE}╔════════════════════════════════════════╗${NC}"
     echo ""
